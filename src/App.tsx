@@ -1,13 +1,13 @@
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
-import Navbar from './components/Navbar.tsx';
-import Home from './components/Home.tsx';
-import About from './components/About.tsx';
-import Portfolio from './components/Portfolio.tsx';
-import Animations from './components/Animations.tsx';
-import Services from './components/Services.tsx';
-import Contact from './components/Contact.tsx';
-import ThemeToggle from './components/ThemeToggle.tsx';
+import Navbar from './components/Navbar';
+import Home from './components/Home';
+import About from './components/About';
+import Portfolio from './components/Portfolio';
+import Animations from './components/Animations';
+import Services from './components/Services';
+import Contact from './components/Contact';
+import ThemeToggle from './components/ThemeToggle';
 
 function App() {
   const [isDark, setIsDark] = useState(false);

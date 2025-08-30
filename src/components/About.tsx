@@ -4,8 +4,6 @@ import {
   Code, 
   Palette, 
   Brain, 
-  Globe, 
-  Smartphone, 
   Zap,
   FileCode,
   FileText,

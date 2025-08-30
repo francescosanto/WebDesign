@@ -3,7 +3,6 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { 
   Globe, 
   Smartphone, 
-  Palette, 
   Code, 
   Zap, 
   Database,

@@ -4,11 +4,7 @@ import {
   Mail, 
   Phone, 
   MapPin, 
-  Linkedin, 
-  Github, 
-  MessageCircle,
-  CheckCircle,
-  Send
+  CheckCircle
 } from 'lucide-react';
 
 const Contact = () => {
@@ -119,29 +115,7 @@ ${formData.name}`;
     }
   ];
 
-  const socialLinks = [
-    {
-      name: 'LinkedIn',
-      icon: Linkedin,
-      url: 'https://linkedin.com/in/francesco-santo',
-      color: 'hover:text-blue-600',
-      bgColor: 'hover:bg-blue-50 dark:hover:bg-blue-900/20'
-    },
-    {
-      name: 'GitHub',
-      icon: Github,
-      url: 'https://github.com/francesco-santo',
-      color: 'hover:text-gray-800 dark:hover:text-white',
-      bgColor: 'hover:bg-gray-50 dark:hover:bg-gray-700'
-    },
-    {
-      name: 'Fiverr',
-      icon: MessageCircle,
-      url: 'https://fiverr.com/francesco-santo',
-      color: 'hover:text-green-600',
-      bgColor: 'hover:bg-green-50 dark:hover:bg-green-900/20'
-    }
-  ];
+
 
   return (
     <section id="contact" className="section-padding bg-gray-50 dark:bg-gray-800">
